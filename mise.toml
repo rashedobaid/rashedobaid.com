@@ -1,4 +1,4 @@
 [tools]
-hugo-extended = "0.171.2"
+hugo-extended = "0.172.0"
 wrangler = "4.171.1"
 node = "26.14.0"
